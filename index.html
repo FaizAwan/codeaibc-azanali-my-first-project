@@ -5,56 +5,334 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BazaarHub — one bazaar, every seller</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="site-head">
-  <div class="container">
-    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">B</span>BazaarHub</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="about.html">About</a>
-      <a href="features.html">Features</a>
-      <a href="services.html">Services</a>
-      <a href="contact.html">Contact us</a>
-      <a href="pricing.html">Pricing</a>
-    </nav>
-    <a class="btn btn-primary head-cta" href="login.html">Open demo</a>
+
+<!-- 1) Top utility strip -->
+<div class="mk-topstrip">
+  <div class="mk-strip-inner">
+    <a href="signup.html">Sell on BazaarHub</a>
+    <a href="contact.html">Help</a>
+    <a href="features.html">Track Order</a>
+    <span class="mk-strip-note">Teaching demo — no real payments or passwords</span>
+  </div>
+</div>
+
+<!-- 2) Header: logo, big search, account links, cart -->
+<header class="mk-header">
+  <div class="mk-header-inner">
+    <a class="mk-logo" href="index.html">
+      <span class="mk-logo-mark" aria-hidden="true">B</span>
+      <span class="mk-logo-text">Bazaar<em>Hub</em></span>
+    </a>
+    <form class="mk-search" id="mkSearchForm" role="search" onsubmit="return false;">
+      <input type="search" id="mkSearchInput" placeholder="Search in BazaarHub" aria-label="Search in BazaarHub">
+      <button type="submit" class="mk-search-btn" aria-label="Search">🔍</button>
+    </form>
+    <div class="mk-head-links">
+      <a class="mk-head-link" href="login.html"><span aria-hidden="true">👤</span> Login</a>
+      <a class="mk-head-link" href="signup.html"><span aria-hidden="true">✨</span> Sign up</a>
+      <a class="mk-cart" href="pricing.html" aria-label="Cart">
+        <span aria-hidden="true">🛒</span> Cart
+        <span class="mk-cart-badge" id="mkCartCount">0</span>
+      </a>
+    </div>
   </div>
 </header>
 
+<!-- 3) Category nav strip -->
+<nav class="mk-catnav" aria-label="Categories">
+  <div class="mk-catnav-inner">
+    <a href="#mkFlash">Mobiles</a>
+    <a href="#mkFlash">Fashion</a>
+    <a href="#mkFlash">Electronics</a>
+    <a href="#mkFlash">Home &amp; Living</a>
+    <a href="#mkFlash">Beauty</a>
+    <a href="#mkFlash">Sports</a>
+    <a href="#mkFlash">Groceries</a>
+    <span class="mk-catnav-sep" aria-hidden="true"></span>
+    <a href="about.html">About</a>
+    <a href="features.html">Features</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact us</a>
+    <a href="pricing.html">Pricing</a>
+  </div>
+</nav>
+
 <main>
-  <section class="hero container">
-    <h1>One bazaar, every seller, one checkout.</h1>
-    <p class="lede">BazaarHub is a multi-seller online marketplace demo: many shops, shared carts and orders, and a full back office for sellers, admin and delivery staff.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="login.html">Open the demo back office</a>
-      <a class="btn btn-ghost" href="pricing.html">See pricing</a>
+  <!-- 4) Hero banner area -->
+  <section class="mk-hero container">
+    <div class="mk-hero-banner">
+      <div class="mk-hero-copy">
+        <p class="mk-hero-kicker">Big Bazaar Sale</p>
+        <h1 class="mk-hero-title">Up to 70% OFF</h1>
+        <p class="mk-hero-sub">Thousands of demo deals across mobiles, fashion, home and more.</p>
+        <a class="mk-shopnow" href="#mkFlash">Shop Now</a>
+      </div>
+      <div class="mk-hero-art" aria-hidden="true">🛍️</div>
     </div>
-    <div class="hero-strip">
-      <div><strong>Multi-seller</strong>Each shop keeps its own products and payouts.</div>
-      <div><strong>Full order flow</strong>Cart, order, shipment, tracking, return, refund.</div>
-      <div><strong>Runs in your browser</strong>Demo data is saved locally, nothing is sent anywhere.</div>
+    <div class="mk-hero-side">
+      <a class="mk-promo mk-promo-teal" href="features.html">
+        <span class="mk-promo-emoji" aria-hidden="true">🚚</span>
+        <strong>Free delivery demo</strong>
+        <span>See how shipments and tracking work</span>
+      </a>
+      <a class="mk-promo mk-promo-orange" href="features.html">
+        <span class="mk-promo-emoji" aria-hidden="true">↩️</span>
+        <strong>Easy returns demo</strong>
+        <span>Try the full return and refund flow</span>
+      </a>
     </div>
   </section>
 
-  <section class="section section-alt">
-    <div class="container">
-      <h2>How the demo works</h2>
-      <div class="grid-3">
-        <div class="card"><span class="step-num">1</span><h3>Pick a role</h3><p>Log in as admin, seller, buyer or delivery staff with the role switcher. It is a demo, so no real password is needed.</p></div>
-        <div class="card"><span class="step-num">2</span><h3>Manage everything</h3><p>Every module — products, orders, payouts, coupons and more — has full create, read, update and delete screens.</p></div>
-        <div class="card"><span class="step-num">3</span><h3>Watch the numbers</h3><p>The dashboard totals are calculated live from your own data, and reports are printable.</p></div>
+  <!-- 5) Category tiles -->
+  <section class="mk-cattiles container" aria-label="Shop by category">
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">📱</span>Mobiles</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">👗</span>Fashion</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">💻</span>Electronics</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">🛋️</span>Home</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">💄</span>Beauty</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">⚽</span>Sports</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">⌚</span>Watches</a>
+    <a class="mk-tile" href="#mkFlash"><span aria-hidden="true">🛒</span>Groceries</a>
+  </section>
+
+  <!-- 6) Flash Sale -->
+  <section class="mk-section container" id="mkFlash">
+    <div class="mk-section-head">
+      <h2>⚡ Flash Sale</h2>
+      <div class="mk-countdown" id="mkCountdown" aria-live="polite">
+        <span>Ends in</span>
+        <b id="mkCdH">00</b>:<b id="mkCdM">00</b>:<b id="mkCdS">00</b>
       </div>
+    </div>
+    <div class="mk-grid mk-grid-flash" id="mkFlashGrid">
+      <article class="mk-card" data-name="wireless earbuds pro bluetooth">
+        <div class="mk-visual mk-v-1" aria-hidden="true">🎧</div>
+        <span class="mk-off">-24%</span>
+        <h3>Wireless Earbuds Pro</h3>
+        <p class="mk-price">Rs. 6,499 <s>Rs. 8,499</s></p>
+        <p class="mk-meta"><span class="mk-stars" aria-label="4.6 out of 5 stars">★★★★★</span> 4.6 · 1,203 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="smart watch fit fitness tracker">
+        <div class="mk-visual mk-v-2" aria-hidden="true">⌚</div>
+        <span class="mk-off">-31%</span>
+        <h3>Smart Watch Fit</h3>
+        <p class="mk-price">Rs. 8,999 <s>Rs. 12,999</s></p>
+        <p class="mk-meta"><span class="mk-stars" aria-label="4.4 out of 5 stars">★★★★☆</span> 4.4 · 864 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="non-stick wok 28cm granite">
+        <div class="mk-visual mk-v-3" aria-hidden="true">🍳</div>
+        <span class="mk-off">-18%</span>
+        <h3>Non-stick Wok 28cm</h3>
+        <p class="mk-price">Rs. 4,470 <s>Rs. 5,450</s></p>
+        <p class="mk-meta"><span class="mk-stars" aria-label="4.5 out of 5 stars">★★★★☆</span> 4.5 · 512 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="cotton bedsheet set king">
+        <div class="mk-visual mk-v-4" aria-hidden="true">🛏️</div>
+        <span class="mk-off">-25%</span>
+        <h3>Cotton Bedsheet Set</h3>
+        <p class="mk-price">Rs. 5,399 <s>Rs. 7,200</s></p>
+        <p class="mk-meta"><span class="mk-stars" aria-label="4.8 out of 5 stars">★★★★★</span> 4.8 · 2,041 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="lawn shirt unstitched 3 piece">
+        <div class="mk-visual mk-v-5" aria-hidden="true">🧵</div>
+        <span class="mk-off">-20%</span>
+        <h3>Lawn Shirt Unstitched</h3>
+        <p class="mk-price">Rs. 3,192 <s>Rs. 3,990</s></p>
+        <p class="mk-meta"><span class="mk-stars" aria-label="4.2 out of 5 stars">★★★★☆</span> 4.2 · 977 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="vitamin c serum skincare">
+        <div class="mk-visual mk-v-6" aria-hidden="true">🧴</div>
+        <span class="mk-off">-15%</span>
+        <h3>Vitamin C Serum</h3>
+        <p class="mk-price">Rs. 1,997 <s>Rs. 2,350</s></p>
+        <p class="mk-meta"><span class="mk-stars" aria-label="4.7 out of 5 stars">★★★★★</span> 4.7 · 3,118 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+    </div>
+    <p class="mk-noresults" id="mkNoResults" hidden>No products match your search. Try "watch", "shoes" or "kurta".</p>
+  </section>
+
+  <!-- 7) Just For You -->
+  <section class="mk-section container" id="mkJust">
+    <div class="mk-section-head"><h2>Just For You</h2></div>
+    <div class="mk-grid" id="mkJustGrid">
+      <article class="mk-card" data-name="smartphone 128gb dual sim">
+        <div class="mk-visual mk-v-2" aria-hidden="true">📱</div><span class="mk-off">-12%</span>
+        <h3>Smartphone 128GB</h3><p class="mk-price">Rs. 39,999 <s>Rs. 45,499</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.3 · 640 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="running shoes sports">
+        <div class="mk-visual mk-v-5" aria-hidden="true">👟</div><span class="mk-off">-35%</span>
+        <h3>Running Shoes</h3><p class="mk-price">Rs. 3,899 <s>Rs. 5,999</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.4 · 1,522 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="analog wrist watch leather">
+        <div class="mk-visual mk-v-1" aria-hidden="true">⌚</div><span class="mk-off">-40%</span>
+        <h3>Classic Wrist Watch</h3><p class="mk-price">Rs. 2,999 <s>Rs. 4,999</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★★</span> 4.6 · 890 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="over ear headphones bass">
+        <div class="mk-visual mk-v-3" aria-hidden="true">🎧</div><span class="mk-off">-28%</span>
+        <h3>Over-Ear Headphones</h3><p class="mk-price">Rs. 4,499 <s>Rs. 6,249</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.2 · 433 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="embroidered kurta men">
+        <div class="mk-visual mk-v-4" aria-hidden="true">👔</div><span class="mk-off">-22%</span>
+        <h3>Embroidered Kurta</h3><p class="mk-price">Rs. 2,499 <s>Rs. 3,199</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.5 · 1,110 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="makeup palette lipstick set">
+        <div class="mk-visual mk-v-6" aria-hidden="true">💄</div><span class="mk-off">-30%</span>
+        <h3>Makeup Palette Set</h3><p class="mk-price">Rs. 1,749 <s>Rs. 2,499</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★★</span> 4.8 · 2,360 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="electric kettle 1.7l">
+        <div class="mk-visual mk-v-3" aria-hidden="true">🫖</div><span class="mk-off">-26%</span>
+        <h3>Electric Kettle 1.7L</h3><p class="mk-price">Rs. 2,219 <s>Rs. 2,999</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.3 · 780 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="laptop backpack 25l">
+        <div class="mk-visual mk-v-5" aria-hidden="true">🎒</div><span class="mk-off">-33%</span>
+        <h3>Laptop Backpack 25L</h3><p class="mk-price">Rs. 2,679 <s>Rs. 3,999</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.4 · 1,005 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="led desk lamp rechargeable">
+        <div class="mk-visual mk-v-1" aria-hidden="true">💡</div><span class="mk-off">-19%</span>
+        <h3>LED Desk Lamp</h3><p class="mk-price">Rs. 1,949 <s>Rs. 2,399</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.1 · 356 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="air fryer 4l kitchen">
+        <div class="mk-visual mk-v-4" aria-hidden="true">🍟</div><span class="mk-off">-27%</span>
+        <h3>Air Fryer 4L</h3><p class="mk-price">Rs. 10,949 <s>Rs. 14,999</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★★</span> 4.7 · 1,890 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="yoga mat exercise">
+        <div class="mk-visual mk-v-2" aria-hidden="true">🧘</div><span class="mk-off">-38%</span>
+        <h3>Yoga Mat 6mm</h3><p class="mk-price">Rs. 1,549 <s>Rs. 2,499</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.5 · 940 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+      <article class="mk-card" data-name="grocery basket dry fruits">
+        <div class="mk-visual mk-v-6" aria-hidden="true">🥜</div><span class="mk-off">-14%</span>
+        <h3>Dry Fruits Basket</h3><p class="mk-price">Rs. 3,449 <s>Rs. 3,999</s></p>
+        <p class="mk-meta"><span class="mk-stars">★★★★☆</span> 4.6 · 512 sold</p>
+        <button class="mk-add" type="button" onclick="mkAddCart(this)">Add to Cart</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- 8) Trust strip -->
+  <section class="mk-trust">
+    <div class="mk-trust-inner container">
+      <div><span aria-hidden="true">🚚</span><strong>Fast delivery</strong><span>Nationwide in 2–4 days</span></div>
+      <div><span aria-hidden="true">🔒</span><strong>Secure payments</strong><span>Demo checkout, no real charges</span></div>
+      <div><span aria-hidden="true">↩️</span><strong>Easy returns</strong><span>7-day return policy demo</span></div>
+      <div><span aria-hidden="true">💬</span><strong>24/7 support</strong><span>We reply to every message</span></div>
     </div>
   </section>
 </main>
 
-<footer class="site-foot">
-  <div class="container">
-    <span>BazaarHub — a teaching demo. No real payments or passwords.</span>
-    <a href="upgrade.html">Make it dynamic</a>
+<!-- 9) Footer -->
+<footer class="mk-footer">
+  <div class="mk-footer-inner container">
+    <div class="mk-foot-col">
+      <h4>Customer Care</h4>
+      <a href="contact.html">Help Center</a>
+      <a href="features.html">Track Order</a>
+      <a href="features.html">Returns &amp; Refunds</a>
+      <a href="contact.html">Contact us</a>
+    </div>
+    <div class="mk-foot-col">
+      <h4>About BazaarHub</h4>
+      <a href="about.html">About us</a>
+      <a href="features.html">Features</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+    </div>
+    <div class="mk-foot-col">
+      <h4>Make Money With Us</h4>
+      <a href="signup.html">Sell on BazaarHub</a>
+      <a href="signup.html">Become a verified seller</a>
+      <a href="pricing.html">Marketplace plans</a>
+      <a href="upgrade.html">Make it dynamic</a>
+    </div>
+    <div class="mk-foot-col">
+      <h4>Payment &amp; Delivery</h4>
+      <p>Cash on delivery, bank transfer and wallet demos.</p>
+      <p>Delivery via TCS and Leopards demo partners.</p>
+      <p class="mk-foot-note">BazaarHub is a teaching demo. Demo products and prices only — no real payments or passwords.</p>
+    </div>
+  </div>
+  <div class="mk-foot-bottom container">
+    <span>© 2025 BazaarHub demo</span>
+    <a href="index.html">Home</a>
+    <a href="login.html">Open demo back office</a>
   </div>
 </footer>
+
+<script>
+/* Small inline scripts: search filter, countdown, cart counter. Demo only. */
+(function(){
+  var cartCount = 0;
+  window.mkAddCart = function(btn){
+    cartCount++;
+    var badge = document.getElementById('mkCartCount');
+    if (badge){ badge.textContent = cartCount; badge.classList.remove('mk-pop'); void badge.offsetWidth; badge.classList.add('mk-pop'); }
+    btn.textContent = 'Added ✓';
+    btn.disabled = true;
+    setTimeout(function(){ btn.textContent = 'Add to Cart'; btn.disabled = false; }, 1200);
+  };
+
+  /* Search filters every product card on the page by name + keywords */
+  var input = document.getElementById('mkSearchInput');
+  var noRes = document.getElementById('mkNoResults');
+  function filter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var cards = document.querySelectorAll('.mk-card');
+    var visible = 0;
+    cards.forEach(function(c){
+      var hay = (c.getAttribute('data-name') || '') + ' ' + (c.querySelector('h3') ? c.querySelector('h3').textContent.toLowerCase() : '');
+      var show = !q || hay.indexOf(q) > -1;
+      c.hidden = !show;
+      if (show) visible++;
+    });
+    if (noRes) noRes.hidden = !(q && visible === 0);
+  }
+  input.addEventListener('input', filter);
+  document.getElementById('mkSearchForm').addEventListener('submit', filter);
+
+  /* Countdown to midnight, updates every second */
+  function pad(n){ return String(n).padStart(2, '0'); }
+  function tick(){
+    var now = new Date();
+    var end = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
+    var s = Math.max(0, Math.floor((end - now) / 1000));
+    document.getElementById('mkCdH').textContent = pad(Math.floor(s / 3600));
+    document.getElementById('mkCdM').textContent = pad(Math.floor((s % 3600) / 60));
+    document.getElementById('mkCdS').textContent = pad(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
 </body>
 </html>
