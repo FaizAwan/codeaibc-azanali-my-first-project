@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make it dynamic — BazaarHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">B</span>BazaarHub</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Do you want to make this DYNAMIC?</h1>
+    <p class="lede">Right now every record lives only in this browser's localStorage. That is perfect for learning, but it means one browser, one user, and no real logins.</p>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="card" style="max-width:760px">
+      <h2>What "dynamic" means</h2>
+      <p>The next step is a real backend: <strong>Python (Flask) with PostgreSQL</strong> on a live server. Then many users can log in at the same time from anywhere, with real hashed passwords, roles and permissions — and every screen you already know keeps working, just reading and writing to a database instead of localStorage.</p>
+      <h2 style="margin-top:24px">Upgrade steps</h2>
+      <ol class="steps">
+        <li><strong>Keep the screens.</strong> The data layer is one file (data.js), so it is replaced by a small API client without touching any module screen.</li>
+        <li><strong>Build the API.</strong> A Flask app with one REST endpoint set per module: list, get, create, update, remove — the same five functions data.js has today.</li>
+        <li><strong>Design the database.</strong> PostgreSQL tables for all 32 modules, with primary keys, foreign keys and indexes, created from a schema.sql file.</li>
+        <li><strong>Add real logins.</strong> Flask-Login with hashed passwords (bcrypt), a role for each of the four user types, and server-side permission checks on every endpoint.</li>
+        <li><strong>Move the side effects server-side.</strong> Stock deduction and seller payouts move into database transactions so two buyers can never oversell the same item.</li>
+        <li><strong>Deploy.</strong> Publish the Flask app with a PostgreSQL database, import your JSON demo data once, and the marketplace is live for many users.</li>
+      </ol>
+      <p style="margin-top:20px"><a class="btn btn-primary" href="admin.html">Back to the demo</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container"><span>BazaarHub — a teaching demo.</span></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — BazaarHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">B</span>BazaarHub</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="features.html">Features</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact us</a>
+      <a href="pricing.html">Pricing</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero"><h1>Login</h1><p class="lede">Choose a role and open the demo back office. Any email works.</p></section>
+  <section class="section" style="padding-top:0">
+    <form class="card form-card" id="loginForm" novalidate>
+      <div class="notice">Demo only — do not enter a real password. It is never stored or sent.</div>
+      <fieldset class="field" style="border:none;padding:0;margin:0 0 16px">
+        <legend style="font-size:.9rem;font-weight:600;margin-bottom:8px;padding:0">Login as</legend>
+        <div class="role-pills">
+          <label><input type="radio" name="role" value="Admin" checked><span>Admin</span></label>
+          <label><input type="radio" name="role" value="Seller"><span>Seller</span></label>
+          <label><input type="radio" name="role" value="Buyer"><span>Buyer</span></label>
+          <label><input type="radio" name="role" value="Delivery"><span>Delivery</span></label>
+        </div>
+      </fieldset>
+      <div class="field" data-field="email">
+        <label for="lEmail">Email <span class="req">*</span></label>
+        <input id="lEmail" name="email" type="email" required value="admin@bazaarhub.pk">
+      </div>
+      <div class="field" data-field="password">
+        <label for="lPass">Demo password (anything works) <span class="req">*</span></label>
+        <input id="lPass" name="password" type="password" required>
+        <p class="field-hint">Type anything, for example "demo". It is not saved.</p>
+      </div>
+      <div class="form-actions">
+        <a class="btn btn-ghost" href="signup.html">Sign up instead</a>
+        <button class="btn btn-primary" type="submit">Enter demo</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container"><span>BazaarHub — a teaching demo.</span><a href="upgrade.html">Make it dynamic</a></div>
+</footer>
+<script src="js/seed.js"></script>
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/public.js"></script>
+</body>
+</html>
